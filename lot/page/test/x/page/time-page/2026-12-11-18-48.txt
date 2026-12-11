@@ -1,0 +1,5 @@
+---
+title: Year, Month, Date, Hour, and Minute Only
+...
+
+Lorem ipsum dolor sit amet.

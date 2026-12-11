@@ -1,0 +1,5 @@
+---
+title: Year and Month Only
+...
+
+Lorem ipsum dolor sit amet.
