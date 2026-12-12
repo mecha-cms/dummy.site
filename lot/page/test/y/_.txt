@@ -1,0 +1,43 @@
+---
+title: '✨'
+description: 'Test for the <a href="https://mecha-cms.com/store/layout/_">✨</a> layout.'
+type: PHP
+...
+
+<?php
+
+if ('POST' === $_SERVER['REQUEST_METHOD']) {
+    cookie('layout.use', $_POST['use'] ?? null);
+    kick($link->path);
+}
+
+?>
+
+<form method="post">
+  <p>
+    <b>Current:</b> <?= s(cookie('layout.use') ?? $state->y->_->use ?? null); ?>
+  </p>
+  <p role="group">
+    <select name="use">
+      <?php
+
+      $use = cookie('layout.use') ?? $state->y->_->use ?? "";
+      $uses = ["" => ['(reset)', $use]];
+
+      foreach (glob(PATH . D . 'boot' . D . 'y' . D . '*' . D . '.index.php', GLOB_NOSORT) as $f) {
+          $uses[$n = basename(dirname($f))] = [$n, $use];
+      }
+
+      asort($uses);
+
+      foreach ($uses as $k => $v) {
+          echo '<option' . ($v[0] === $v[1] ? ' selected' : "") . ' value="' . $k . '">' . eat($v[0]) . '</option>';
+      }
+
+      ?>
+    </select>
+    <button type="submit">
+      <?= i('Use'); ?>
+    </button>
+  </p>
+</form>

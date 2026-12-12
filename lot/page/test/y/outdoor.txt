@@ -1,0 +1,7 @@
+---
+title: Force `outdoor`
+description: Force layout to `outdoor`.
+layout:
+  use: outdoor
+type: Markdown
+...
