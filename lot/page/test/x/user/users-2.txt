@@ -1,0 +1,14 @@
+---
+title: Mixed Users
+description: Lorem ipsum dolor sit amet.
+users:
+  - '@guest'
+  - 1
+  - 2
+  - 3
+  - Taufik Nurrohman
+  - guest
+type: Markdown
+...
+
+Lorem ipsum dolor sit amet.

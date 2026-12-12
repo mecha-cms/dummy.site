@@ -1,10 +1,13 @@
 ---
-title: Mixed Authors and Users
+title: Mixed Authors
 description: Lorem ipsum dolor sit amet.
 authors:
   - '@guest'
   - 1
+  - 2
+  - 3
   - Taufik Nurrohman
+  - guest
 type: Markdown
 ...
 

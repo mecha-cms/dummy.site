@@ -1,0 +1,8 @@
+---
+title: With User ID (Invalid Key)
+description: Lorem ipsum dolor sit amet.
+author: 1 # ← will be treated as literal author (display) name
+type: Markdown
+...
+
+Lorem ipsum dolor sit amet.

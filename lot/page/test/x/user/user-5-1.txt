@@ -1,0 +1,8 @@
+---
+title: With User Name (Invalid Value)
+description: Lorem ipsum dolor sit amet.
+user: '@taufik-nurrohman' # ← valid only if there is a user file stored as `.\lot\user\@taufik-nurrohman.*`
+type: Markdown
+...
+
+Lorem ipsum dolor sit amet.
