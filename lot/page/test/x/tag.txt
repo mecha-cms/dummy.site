@@ -1,0 +1,5 @@
+---
+title: Tag
+description: 'Test for the [Tag](https://mecha-cms.com/store/extension/tag) extension.'
+type: Markdown
+...

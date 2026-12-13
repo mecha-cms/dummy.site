@@ -1,0 +1,7 @@
+---
+id: 3
+title: 'Author #3'
+status: 2
+...
+
+Lorem ipsum dolor sit amet.

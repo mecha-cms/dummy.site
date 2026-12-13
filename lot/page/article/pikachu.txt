@@ -7,7 +7,7 @@ author: Taufik Nurrohman
 type: Markdown
 ...
 
-![Pikachu](/lot/asset/pikachu.png)
+![Pikachu](/asset/page/article/pikachu/pikachu.png)
 
 Pikachu (Japanese: ピカチュウ) are a species of Pokémon, fictional creatures that appear in an assortment of video
 games, animated television shows and movies, trading card games, and comic books licensed by The Pokémon Company, a

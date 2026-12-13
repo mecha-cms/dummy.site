@@ -50,7 +50,7 @@ user: taufik-nurrohman
 }</code></pre>
 <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.</p>
 <figure>
-  <img alt="900 × 300" loading="lazy" src="/lot/asset/image.png">
+  <img alt="900 × 300" loading="lazy" src="/asset/image.png">
   <figcaption>Image caption goes here.</figcaption>
 </figure>
 <p>Nam liber tempor cum soluta nobis eleifend option congue nihil imperdiet doming id quod mazim placerat facer possim assum. Typi non habent claritatem insitam; est usus legentis in iis qui facit eorum claritatem. Investigationes demonstraverunt lectores legere me lius quod ii legunt saepius. Claritas est etiam processus dynamicus, qui sequitur mutationem consuetudium lectorum. Mirum est notare quam littera gothica, quam nunc putamus parum claram, anteposuerit litterarum formas humanitatis per seacula quarta decima et quinta decima. Eodem modo typi, qui nunc nobis videntur parum clari, fiant sollemnes in futurum.</p>
@@ -63,14 +63,14 @@ user: taufik-nurrohman
 <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat <sup id="from:1.1"><a href="#to:1" role="doc-noteref">1</a></sup></p>
 <p>
   <video controls>
-    <source src="/lot/asset/video.mp4" type="video/mp4">
-    <source src="/lot/asset/video.webm" type="video/webm">
+    <source src="/asset/video.mp4" type="video/mp4">
+    <source src="/asset/video.webm" type="video/webm">
     Sorry, your browser does not support embedded videos.
   </video>
 </p>
 <p>
   <audio controls>
-    <source src="/lot/asset/audio.mp3" type="audio/mpeg">
+    <source src="/asset/audio.mp3" type="audio/mpeg">
     Your browser does not support embedded audios.
   </audio>
 </p>

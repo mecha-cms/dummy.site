@@ -5,8 +5,8 @@ author: Taufik Nurrohman
 type: Markdown
 ...
 
-![Image](/lot/asset/page/article/calendars/6863524.jpg)
- Photo by [Nataliya Vaitkevich][author] from [Pexels][link].
+![Image](/asset/page/article/calendars/6863524.jpg)
+ Photo by [Nataliya Vaitkevich][1] from [Pexels][2].
 
 Common types of calendars can be based on the Sun or on the Moon. The solar calendar is based on the solar year. Since
 the solar year is 365.2422 days long, solar calendars consist of regular years of 365 days and have an extra day every
@@ -17,5 +17,5 @@ The lunar calendar is synchronized to the lunar month rather than the solar year
 and a half days long, most lunar calendars have alternating months of twenty-nine and thirty days. A twelve-month lunar
 year thus has 354 days, 11 days shorter than a solar year.
 
- [author]: https://www.pexels.com/@n-voitkevich
- [link]: https://www.pexels.com/photo/tax-return-form-and-2021-planner-on-pink-surface-6863524
+ [1]: https://www.pexels.com/@n-voitkevich
+ [2]: https://www.pexels.com/photo/tax-return-form-and-2021-planner-on-pink-surface-6863524

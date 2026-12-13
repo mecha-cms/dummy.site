@@ -5,7 +5,7 @@ author: Taufik Nurrohman
 type: Markdown
 ...
 
-![Image](/lot/asset/page/article/vaccines/5878512.jpg)
+![Image](/asset/page/article/vaccines/5878512.jpg)
  Photo by [Artem Podrez][1] from [Pexels][2].
 
 Vaccines are prepared from harmful viruses or bacteria and administered to patients to provide immunity to specific

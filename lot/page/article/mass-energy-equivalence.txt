@@ -7,7 +7,7 @@ author: Wikipedia
 type: Markdown
 ...
 
-![Image](/lot/asset/page/article/mass-energy-equivalence/414837.jpg)
+![Image](/asset/page/article/mass-energy-equivalence/414837.jpg)
  Photo by [Pixabay][1] from [Pexels][2].
 
 In physics, **mass–energy equivalence** is the relationship between mass and energy in a system’s rest frame, where the

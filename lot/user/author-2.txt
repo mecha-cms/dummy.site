@@ -1,0 +1,6 @@
+---
+title: 'Author #2'
+status: 2
+...
+
+Lorem ipsum dolor sit amet.
