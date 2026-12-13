@@ -1,9 +1,9 @@
 +/poll.json
-+/view.json
++/visit.json
 +/votes
 +/votes.json
 +/votes/*
-lot/user/*/+/.hub
-lot/user/*/+/.try
+lot/user/*/+/hub
+lot/user/*/+/try
 lot/user/*/+/pass.txt
 lot/user/*/+/token.txt
